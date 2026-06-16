@@ -93,7 +93,7 @@ void cariStack() {
         }
     }
 
-    // Trik Instan: Bersihkan layar dan tampilkan menu + status ketemu secara bersamaan!
+    //unutk membrsihkan layar dan tampilkan menu + status ketemu secara bersamaan
     system("cls");
     cout << "+++++++++ stack +++++++++" << endl;
     tampilStack();
@@ -145,7 +145,7 @@ void cariQueue() {
     if (isQueueEmpty()) {     
         return;              
     }
-    // --- PROSES AUTO SORTING (BUBBLE SORT A-Z) ---
+    // --- PROSES AUTO SORTING (BUBBLE SORT A-Z)
     for (int i = 0; i < top_queue - 1; i++) {
         for (int j = 0; j < top_queue - i - 1; j++) {
             if (data_queue[j] > data_queue[j + 1]) {
@@ -175,7 +175,7 @@ void cariQueue() {
             akhir = tengah - 1; 
         }
     }
-    // Trik Instan: Bersihkan layar dan tampilkan menu + status ketemu secara bersamaan!
+    // untuk membersihkan layar dan tampilkan menu + status ketemu secara bersamaan
     system("cls");
     cout << "+++++++++ queue +++++++++" << endl;
     tampilQueue();
@@ -263,7 +263,7 @@ int main() {
             goto menu_queue;               
         }
     } else {                   
-        goto menu_utama; // Sisa jeda system("pause") di sini resmi dihapus total!              
+        goto menu_utama;            
     }
     return 0;                  
 }
